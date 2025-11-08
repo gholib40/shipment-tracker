@@ -1,0 +1,60 @@
+{
+  "shipment": [
+    {
+      "id": 1,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    },
+    {
+      "id": 2,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    },
+    {
+      "id": 3,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    },
+    {
+      "id": 4,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    },
+    {
+      "id": 5,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truckk"
+    },
+    {
+      "id": 6,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    },
+    {
+      "id": 7,
+      "origin": "Jakarta",
+      "destination": "Bandung",
+      "status": "Not Assigned",
+      "transporter": null,
+      "vehicle": "Truck"
+    }
+  ]
+}
